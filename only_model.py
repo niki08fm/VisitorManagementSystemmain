@@ -613,8 +613,8 @@ def fix_indian_plate(text):
 
 def main():
     # CONFIG
-    yolo_path = r'D:\projects\freelancer\gms\automatic-number-plate-recognition-python-yolov8\models\yolov8n.pt'
-    plate_model_path = r'D:\projects\freelancer\gms\automatic-number-plate-recognition-python-yolov8\models\license_plate_detector.pt'
+    yolo_path = r'C:\Users\mekap\OneDrive\Desktop\brahma\GMS_client-52-\models\yolov8n.pt'
+    plate_model_path = r'C:\Users\mekap\OneDrive\Desktop\brahma\GMS_client-52-\models\license_plate_detector.pt'
     image_path = 'image.png' 
     
     print("Loading models...")
